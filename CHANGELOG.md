@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/Project-Colony/Shift/compare/v0.2.1...v0.2.2) (2026-12-04)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 8 updates ([#35](https://github.com/Project-Colony/Shift/issues/35)) ([f9addb5](https://github.com/Project-Colony/Shift/commit/f9addb5bde47908a5133e62fc03e831feaeede12))
+
 ## [0.2.1](https://github.com/Project-Colony/Shift/compare/v0.2.0...v0.2.1) (2026-11-24)
 
 
