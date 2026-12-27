@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.3](https://github.com/Project-Colony/Shift/compare/v0.2.2...v0.2.3) (2026-12-22)
+
+
+### Fixes
+
+* **deps:** bump moxcms from 0.8.1 to 0.8.2 ([#40](https://github.com/Project-Colony/Shift/issues/40)) ([4e9d366](https://github.com/Project-Colony/Shift/commit/4e9d3663f3442bf0942be13489498c620c0dfd66))
+* **deps:** bump the cargo-minor group with 21 updates ([#39](https://github.com/Project-Colony/Shift/issues/39)) ([e92af3b](https://github.com/Project-Colony/Shift/commit/e92af3b202ccd9be92232d5fdfd4aa95e5b44999))
+* **deps:** bump the cargo-minor group with 9 updates ([#37](https://github.com/Project-Colony/Shift/issues/37)) ([b2132d9](https://github.com/Project-Colony/Shift/commit/b2132d93fe108167cd3b1c7a60be5f65d26c2fff))
+
 ## [0.2.2](https://github.com/Project-Colony/Shift/compare/v0.2.1...v0.2.2) (2026-12-04)
 
 
