@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.4](https://github.com/Project-Colony/Shift/compare/v0.2.3...v0.2.4) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump windows-sys from 0.52.0 to 0.59.0 ([#44](https://github.com/Project-Colony/Shift/issues/44)) ([32a84eb](https://github.com/Project-Colony/Shift/commit/32a84eb9011e082f895e5a6f42ed56448c341679))
+* **deps:** update the dependencies ([#46](https://github.com/Project-Colony/Shift/issues/46)) ([610649d](https://github.com/Project-Colony/Shift/commit/610649da2a81b78eda20fa52123f84e3a1711fd5))
+
 ## [0.2.3](https://github.com/Project-Colony/Shift/compare/v0.2.2...v0.2.3) (2026-12-22)
 
 
