@@ -2719,7 +2719,7 @@ dependencies = [
 
 [[package]]
 name = "shift"
-version = "0.2.4"
+version = "0.2.5"
 dependencies = [
  "colony-ui",
  "iced",

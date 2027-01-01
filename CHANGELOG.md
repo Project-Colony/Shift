@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.5](https://github.com/Project-Colony/Shift/compare/v0.2.4...v0.2.5) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#50](https://github.com/Project-Colony/Shift/issues/50)) ([a21b540](https://github.com/Project-Colony/Shift/commit/a21b5408bce155e046e733eb999a37ca9bc95bbe))
+* **deps:** bump the cargo-minor group across 1 directory with 11 updates ([#54](https://github.com/Project-Colony/Shift/issues/54)) ([5c2d16e](https://github.com/Project-Colony/Shift/commit/5c2d16e484d16009dbdef20e7cd44a2daee07524))
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#49](https://github.com/Project-Colony/Shift/issues/49)) ([374c9d2](https://github.com/Project-Colony/Shift/commit/374c9d22927cd953a4aca11c2bcb6baec903c7fd))
+* **deps:** bump zbus_macros from 5.19.2 to 5.19.3 ([#51](https://github.com/Project-Colony/Shift/issues/51)) ([efa0349](https://github.com/Project-Colony/Shift/commit/efa03490180e5942b5ecb2ca403edc28002a2823))
+
 ## [0.2.4](https://github.com/Project-Colony/Shift/compare/v0.2.3...v0.2.4) (2026-12-31)
 
 
